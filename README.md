@@ -1,7 +1,8 @@
 # MM-CTR Challenge: item embeddings and Deep Interest Network
 
 Participation in the MM-CTR challenge (WWW 2025, EReL@MIR workshop): https://www.codabench.org/competitions/5372/
-
+## Video presentation (2 min)
+[Watch the video](https://drive.google.com/file/d/1t3256lKulGgusbwJcJpctwwXdhAq1UGY/view?usp=sharing)
 ## 1. Problem
 
 Given a user history and a candidate micro-video, the model predicts the probability that the user clicks on it.
